@@ -3,7 +3,7 @@
  * Plugin Name:       Easy PDF & Word
  * Plugin URI:        https://easypdf.biztech-eg.com/guide/wordpress-plugin
  * Description:       PDF and Word documents in any language, with first-class Arabic: invoices, tax invoices, credit notes and delivery notes for WooCommerce, and a PHP API for your own documents.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 7.0
  * Requires PHP:      8.2
  * Author:            BizTech
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'EASY_PDF_WORD_VERSION', '1.0.0' );
+define( 'EASY_PDF_WORD_VERSION', '1.0.1' );
 define( 'EASY_PDF_WORD_FILE', __FILE__ );
 
 // Checked before any PHP 8.2 code is loaded, so older PHP gets a notice instead of a fatal error.

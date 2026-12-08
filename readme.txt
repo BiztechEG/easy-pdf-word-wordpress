@@ -4,7 +4,7 @@ Tags: pdf, invoice, arabic, woocommerce, zatca
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,9 @@ To WordPress's temp folder, in an `easy-pdf-word` folder. On shared hosting, set
 2. An Arabic tax invoice with the ZATCA QR code.
 
 == Changelog ==
+
+= 1.0.1 =
+* Security: uses Easy PDF & Word 1.6, which leaves out images with more than 25 million pixels before they are decoded. A small file that claims huge dimensions can no longer use gigabytes of memory while a document is made. Developers can change the limit with `images.max_pixels` in the `easy_pdf_word_config` filter.
 
 = 1.0.0 =
 * First release.
