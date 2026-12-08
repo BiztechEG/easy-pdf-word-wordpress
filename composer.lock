@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "89e17a81cc5d2ada436b40032593d997",
+    "content-hash": "9a6bfa2d077f2b4b6d61af3cfab4d500",
     "packages": [
         {
             "name": "biztecheg/easy-pdf-word",
-            "version": "v1.5.0",
+            "version": "v1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/BiztechEG/easy-pdf-word.git",
-                "reference": "8f86f62d1554d0aa2013009822e9b290f12bc13a"
+                "reference": "9b9869c4814b96d9fb5039ff648571b62a0bf217"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/BiztechEG/easy-pdf-word/zipball/8f86f62d1554d0aa2013009822e9b290f12bc13a",
-                "reference": "8f86f62d1554d0aa2013009822e9b290f12bc13a",
+                "url": "https://api.github.com/repos/BiztechEG/easy-pdf-word/zipball/9b9869c4814b96d9fb5039ff648571b62a0bf217",
+                "reference": "9b9869c4814b96d9fb5039ff648571b62a0bf217",
                 "shasum": ""
             },
             "require": {
@@ -87,7 +87,7 @@
                 "security": "https://github.com/BiztechEG/easy-pdf-word/security/policy",
                 "source": "https://github.com/BiztechEG/easy-pdf-word"
             },
-            "time": "2026-10-28T17:47:37+00:00"
+            "time": "2026-12-08T12:04:10+00:00"
         },
         {
             "name": "chillerlan/php-qrcode",
